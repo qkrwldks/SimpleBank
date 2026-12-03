@@ -1,0 +1,8 @@
+name: SimpleBank
+version: '1.0'
+main: com.example.simplebank.BankPlugin
+api-version: '26.3'
+commands:
+  bank:
+    aliases: [은행]
+    description: 은행 명령어
